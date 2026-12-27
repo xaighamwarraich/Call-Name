@@ -1,2 +1,2 @@
-# Call-Name-anouncer-for-whatsapp and phone calls
+# Call-Name
 Call name anouncer for calls 
